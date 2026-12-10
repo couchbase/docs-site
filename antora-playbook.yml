@@ -265,6 +265,8 @@ content:
     branches: [main]
   - url: https://github.com/couchbaselabs/docs-agentmemory # private
     branches: [release/1.0, release/1.1]
+  - url: https://github.com/couchbaselabs/docs-compatibility # private
+    branches: [release/1.0]          # `converge` component (Couchbase Converge)
   - url: https://github.com/couchbaselabs/docs-mcp-server # private
     branches: [release/1.1, release/1.0, cloud]
 
