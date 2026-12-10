@@ -1,0 +1,30 @@
+# docs-next: the future-state docs stack, built beside the current one.
+# Same content and UI as production, plus the chunks JSON output for the
+# Docs Knowledge store. Published only by docs-infra's next-deploy workflow,
+# to its own bucket.
+antora:
+  extensions:
+  - require: ./lib/chunks-json.js
+    output_dir: ./build/chunks
+
+site:
+  title: Couchbase Docs (next)
+  url: https://docs-next.docs-test.couchbase.com
+  start_page: home::index.adoc
+  robots: disallow
+  keys:
+    google_analytics: ~
+
+content:
+
+  $select:
+    - '.'
+    - '**' # everything
+
+  # same cut as staging to begin with: the newest 3 branches of each source.
+  # Remove to build every version, as production does.
+  $prune: 3
+
+  sources:
+  - url: .
+    branches: HEAD
