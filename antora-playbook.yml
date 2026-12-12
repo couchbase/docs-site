@@ -66,7 +66,6 @@ site:
     # see https://confluence.issues.couchbase.com/wiki/spaces/DOCS/pages/2963243023/FAQ+how+does+the+top+nav+bar+work
     nav_groups: >
       [
-        { "title": "Start Here", "startPage": "home::start-here.adoc"},
         { "title": "Server", "startPage": "home::server.adoc",
           "color": "#c41016",
           "subGroups": [
@@ -121,6 +120,12 @@ site:
               "expandHeaderLevels": 1
             }
           ]
+        },
+        { "title": "Converge",
+          "startPage": "converge::index.adoc",
+          "components": ["converge"],
+          "color": "#b8336a",
+          "expandHeaderLevels": 1
         },
         { "title": "Mobile / Edge", "startPage": "home::mobile.adoc",
           "subGroups": [
@@ -265,6 +270,8 @@ content:
     branches: [main]
   - url: https://github.com/couchbaselabs/docs-agentmemory # private
     branches: [release/1.0, release/1.1]
+  - url: https://github.com/couchbaselabs/docs-compatibility # private
+    branches: [release/1.0]          # `converge` component (Couchbase Converge)
   - url: https://github.com/couchbaselabs/docs-mcp-server # private
     branches: [release/1.1, release/1.0, cloud]
 
