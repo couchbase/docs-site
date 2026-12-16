@@ -47,7 +47,7 @@ site:
       [
         { "title": "Server",
           "startPage": "home::server.adoc",
-          "components": ["server", "operator", "enterprise-analytics", "cloud-native-gateway", "converge"],
+          "components": ["server", "operator", "enterprise-analytics", "cloud-native-gateway"],
           "color": "#c41016"
         },
         { "title": "Mobile / Edge",
@@ -60,6 +60,12 @@ site:
           "components": ["cloud", "app-services", "analytics"],
           "expandHeaderLevels": 1,
           "color": "#e8830c"
+        },
+        { "title": "Converge",
+          "startPage": "converge::index.adoc",
+          "components": ["converge"],
+          "color": "#b8336a",
+          "expandHeaderLevels": 1
         },
         { "title": "AI Data Plane",
           "startPage": "ai:get-started:intro.adoc",
