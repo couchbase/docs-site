@@ -103,9 +103,10 @@ Only Couchbase employees can contribute to the documentation in these components
 The Backup repository uses the Gerrit workflow and custom branch patterns.
 Like the CLI repository, this repository is used to create the Backup pages in the Couchbase documentation, and standalone man pages.
 
-==== Autonomous Operator
+[#autonomous-operator]
+==== Kubernetes Operator
 
-The Autonomous Operator repository uses the Gerrit workflow and custom branch patterns.
+The Kubernetes Operator repository uses the Gerrit workflow and custom branch patterns.
 
 ==== Analytics
 
