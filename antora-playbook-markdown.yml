@@ -83,7 +83,6 @@ site:
   keys:
     nav_groups: >
       [
-        { "title": "Start Here", "startPage": "home::start-here.adoc"},
         { "title": "Server", "startPage": "home::server.adoc",
           "color": "#c41016",
           "subGroups": [
@@ -138,6 +137,12 @@ site:
               "expandHeaderLevels": 1
             }
           ]
+        },
+        { "title": "Converge",
+          "startPage": "converge::index.adoc",
+          "components": ["converge"],
+          "color": "#b8336a",
+          "expandHeaderLevels": 1
         },
         { "title": "Mobile / Edge", "startPage": "home::mobile.adoc",
           "subGroups": [
@@ -272,6 +277,9 @@ content:
       branches:
         - release/1.0
         - release/1.1
+    - url: https://github.com/couchbaselabs/docs-compatibility
+      branches:
+        - release/1.0
     - url: https://github.com/couchbaselabs/docs-mcp-server
       branches:
         - release/1.1
