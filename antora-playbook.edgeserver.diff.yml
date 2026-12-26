@@ -1,0 +1,54 @@
+# RUN:
+#  scripts/patch-cutdown-playbook antora-playbook.edgeserver
+#
+# The evergreen Edge Server preview, https://edgeserver.docs-test.couchbase.com
+#
+# TO REPOINT at the next release: in both Edge Server sources below, put the new
+# release branch first (move the '+*' to it in docs-couchbase-lite-edge-server),
+# update page-watermark, then run the command above and commit both files.
+
+antora:
+  extensions:
+  - ./lib/report-tree.js
+  - ./lib/merge-prs.js
+
+site:
+  title: "Couchbase Docs - Edge Server Preview"
+  robots: disallow
+
+content:
+  $select:
+    - 'none'
+
+  sources:
+   - url: .
+     start_path: home
+     branches: HEAD
+
+    # '+*' also merges the open, non-draft PRs into the release branch: see lib/merge-prs.js
+   - url: https://github.com/couchbaselabs/docs-couchbase-lite-edge-server
+     branches:
+       - release/1.2+*
+       - release/1.1
+       - release/1.0
+
+    # REST API reference. release/1.2 is picked up once the branch exists.
+   - url: https://github.com/couchbase/edge-server
+     branches:
+       - release/1.2
+       - release/1.1
+       - release/1.0
+     start_path: docs
+
+    # Edge Server pages link to these
+   - url: https://github.com/couchbase/docs-couchbase-lite
+     branches: release/4.1
+
+   - url: https://github.com/couchbase/docs-sync-gateway
+     branches: release/4.1
+
+asciidoc:
+  attributes:
+    page-show-preview-banner: true
+    page-hide-preview-link: true
+    page-watermark: "Edge Server 1.2 Preview"
