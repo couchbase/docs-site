@@ -11,7 +11,7 @@ If you find an error, or see room for improvement on a page, please don't keep i
 Even if you don't plan to make the change yourself, we would still like to know what it is!
 Raise a DOC bug and someone on the team will look at it.
 
-You can also raise a DOC issue by clicking the btn:[Feedback?] button in the bottom-right corner of any page on this site.
+You can also raise a DOC issue by clicking btn:[Leave Additional Feedback?] on any page on this site.
 
 === How Do I Submit a Good DOC Issue?
 
